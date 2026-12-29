@@ -1,12 +1,43 @@
-# React + Vite
+# User & Teacher Directory — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React/Vite interface with login, registration, teacher registration, users and teachers routes, a shared authentication context and protected routes.
 
-Currently, two official plugins are available:
+## Project structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `index.html` — Page entry point
+- `public/` — Static assets
+- `src/` — Application source
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install Node.js and npm. Use the repository's existing lockfiles and configure any required services before starting.
+
+
+```bash
+git clone https://github.com/sumitkshatrya/Codeigniter-frontend.git
+cd Codeigniter-frontend
+```
+### Application
+
+
+```bash
+npm install
+npm run dev
+```
+Available checks: `npm run build`, `npm run lint`, `npm run preview`.
+
+Configure the API base URL in the existing client API service before testing against a locally running backend. Do not include secrets in browser code.
+
+## Technology
+
+`react` · `react-router-dom` · `vite` · `tailwindcss`
+
+## Verification
+
+Pair with [Codeigniter-backend](https://github.com/sumitkshatrya/Codeigniter-backend); test registration, authentication and protected route behavior with synthetic records.
+
+The commands above are defined by the repository. Build and runtime results should be checked in the target environment before deployment.
+
+## Maintenance
+
+Keep changes focused, document configuration requirements, and follow the [commit and review conventions](https://github.com/sumitkshatrya/sumitkshatrya/blob/main/CONTRIBUTING.md). Report reproducible bugs through the repository's issue tracker without including credentials or personal data.
