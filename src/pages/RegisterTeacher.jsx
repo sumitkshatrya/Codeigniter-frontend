@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useAuth } from "../AuthContext";
+import { useAuth } from "../authState";
 
 export default function RegisterTeacher() {
   const [formData, setFormData] = useState({
@@ -41,7 +41,7 @@ export default function RegisterTeacher() {
     try {
       await registerTeacher(formData);
       alert("Registration successful! You can now log in.");
-    } catch (e) {
+    } catch {
       setError("Registration failed. Please try again.");
     } finally {
       setLoading(false);
