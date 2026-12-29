@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useAuth } from "../AuthContext";
+import { useAuth } from "../authState";
 
 export default function Register() {
   const [formData, setFormData] = useState({
@@ -36,7 +36,7 @@ export default function Register() {
       await register(formData);
       // Consider a more user-friendly success message or redirect
       alert("Registration successful!");
-    } catch (e) {
+    } catch {
       setError("Registration failed. Please try again.");
     } finally {
       setLoading(false);

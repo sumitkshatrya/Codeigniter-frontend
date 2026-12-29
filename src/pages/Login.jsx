@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useAuth } from "../AuthContext";
+import { useAuth } from "../authState";
 import { useNavigate } from "react-router-dom";
 
 export default function Login() {
@@ -24,7 +24,7 @@ export default function Login() {
     try {
       await login(email, password);
       navigate("/users");
-    } catch (e) {
+    } catch {
       setError("Login failed. Please check your email and password.");
     } finally {
       setLoading(false);

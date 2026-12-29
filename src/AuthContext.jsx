@@ -1,8 +1,6 @@
-import { createContext, useContext, useState } from "react";
+import { useState } from "react";
+import { AuthCtx } from "./authState";
 import api from "./api";
-
-const AuthCtx = createContext();
-export const useAuth = () => useContext(AuthCtx);
 
 export default function AuthProvider({ children }) {
   const [token, setToken] = useState(localStorage.getItem("token"));
